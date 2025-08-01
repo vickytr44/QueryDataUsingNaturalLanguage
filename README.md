@@ -12,7 +12,27 @@ QueryDataUsingNaturalLanguage is a Python-based toolkit that enables users to ge
 - Report and chart generation from data
 - Example-driven modules for learning and testing
 
+## Prerequisites
+
+This project uses the Azure OpenAI service so you will need azure open ai endpoint.
+
+If you wish to use a different service (such as OpenAI directly), you will need to update the code and environment variables accordingly.
+
 ## Installation
+
+## Environment Variables
+
+Before running the application, create a `.env` file in the project root with the following variables:
+
+```env
+#OPENAI_API_KEY=your_openai_api_key
+AZURE_OPENAI_API_KEY=your_azure_openai_api_key
+OPENAI_API_VERSION=your_api_version
+AZURE_OPENAI_ENDPOINT=https://your-azure-openai-endpoint/
+MODEL_NAME=your_model_name
+```
+
+Replace the placeholder values with your actual API keys and endpoint information. Do not share your secret keys publicly.
 
 1. **Clone the repository:**
 
